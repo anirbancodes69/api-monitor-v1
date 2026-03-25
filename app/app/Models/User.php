@@ -46,4 +46,9 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    public function endpoints()
+    {
+        return $this->hasMany(Endpoint::class);
+    }
 }
