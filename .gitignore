@@ -1,0 +1,18 @@
+# Laravel
+/app/vendor
+/app/node_modules
+/app/storage/*.key
+/app/.env
+
+# Logs
+*.log
+
+# Docker
+docker/mysql/data
+
+# OS
+.DS_Store
+
+# IDE
+.vscode
+.idea
